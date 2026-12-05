@@ -8,11 +8,30 @@
 [![License](https://poser.pugx.org/sunnysideup/set-my-site-as-preferred-source-in-google/license)](https://packagist.org/packages/sunnysideup/set-my-site-as-preferred-source-in-google)
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/set-my-site-as-preferred-source-in-google/d/monthly)](https://packagist.org/packages/sunnysideup/set-my-site-as-preferred-source-in-google)
 
-## Documentation
+## TL;DR
 
--   [Developer Docs](docs/en/INDEX.md)
--   [User Guide](docs/en/userguide.md)
--   [API Docs](http://docs.ssmods.com/sunnysideup/set-my-site-as-preferred-source-in-google/classes.xhtml)
+Anywhere in your php code you can add:
+
+```php
+
+use Sunnysideup\SetMySiteAsPreferredSourceInGoogle\GetLink;
+
+class MyClass 
+{
+
+    function MyLink(): string
+    {
+        return return GetLink::link_only();
+    }
+
+
+    function MyATag(): string
+    {
+        return return GetLink::a_tag();
+    }
+}
+
+```
 
 ## Requirements
 
